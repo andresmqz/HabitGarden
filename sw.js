@@ -1,5 +1,5 @@
 // Habit Garden offline cache. Bump the version when you change index.html.
-const CACHE = 'habit-garden-v4';
+const CACHE = 'habit-garden-v5';
 const SHELL = ['./', './index.html', './manifest.webmanifest', './icon-180.png', './icon-512.png'];
 
 self.addEventListener('install', e => {
